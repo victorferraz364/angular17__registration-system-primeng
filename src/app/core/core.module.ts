@@ -4,6 +4,7 @@ import { PrimeNgModule } from "../shared/prime-ng/prime-ng.module";
 import { DeleteButtonComponent } from "./components/delete-button/delete-button.component";
 import { ScrollerViewComponent } from "./components/scroller-view/scroller-view.component";
 
+
 @NgModule({
     imports:[
         PrimeNgModule

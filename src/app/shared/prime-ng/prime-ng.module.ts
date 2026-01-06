@@ -9,8 +9,8 @@ import { CalendarModule } from 'primeng/calendar';
 import { ConfirmDialogModule } from 'primeng/confirmdialog';
 import { ToastModule } from 'primeng/toast';
 import { ConfirmationService, MessageService } from 'primeng/api';
-
-
+import { ProductService } from "../../tests/order-list/service/product.service";
+import { OrderListModule } from 'primeng/orderlist';
 
 
 @NgModule({
@@ -23,8 +23,10 @@ import { ConfirmationService, MessageService } from 'primeng/api';
         AvatarModule,
         CalendarModule,
         ConfirmDialogModule,
-        ToastModule
-    ],
+        ToastModule,
+        ButtonModule,
+      
+],
     exports: [
         ButtonModule,
         TableModule,
@@ -40,7 +42,8 @@ import { ConfirmationService, MessageService } from 'primeng/api';
     ],
     providers: [
         ConfirmationService,
-        MessageService
+        MessageService,
+        ProductService,
     ]
 })
 

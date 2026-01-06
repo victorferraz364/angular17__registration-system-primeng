@@ -3,6 +3,8 @@ import { CoreModule } from './core/core.module';
 import { NutritionModule } from "./freatures/nutrition.module/nutrition.module";
 import { PrimeNGConfig } from 'primeng/api';
 import { environment } from '../environments/environment';
+import { OrderList } from 'primeng/orderlist';
+import { OrderListComponent } from './tests/order-list/order-list.component';
 
 @Component({
   selector: 'app-root',
@@ -11,7 +13,8 @@ import { environment } from '../environments/environment';
 
 
     CoreModule,
-    NutritionModule
+    NutritionModule,
+    OrderListComponent
 
   ],
   templateUrl: './app.component.html',
